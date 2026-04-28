@@ -1,0 +1,55 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+	<!-- wp:group {"className":"tcca-page-hero","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group tcca-page-hero">
+		<!-- wp:group {"className":"tcca-shell","layout":{"type":"constrained"}} -->
+		<div class="wp-block-group tcca-shell">
+			<!-- wp:html --><p class="tcca-eyebrow">Search</p><!-- /wp:html -->
+			<!-- wp:query-title {"type":"search"} /-->
+			<!-- wp:search {"label":"","placeholder":"ค้นหา…","buttonText":"ค้นหา"} /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"tcca-news-index","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group tcca-news-index">
+		<!-- wp:group {"className":"tcca-shell","layout":{"type":"constrained"}} -->
+		<div class="wp-block-group tcca-shell">
+			<!-- wp:query {"queryId":2,"query":{"perPage":12,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"className":"tcca-cards-grid"} -->
+					<!-- wp:group {"className":"tcca-news-card","layout":{"type":"constrained"}} -->
+					<div class="wp-block-group tcca-news-card">
+						<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","className":"tcca-news-card__cover"} /-->
+						<!-- wp:group {"className":"tcca-news-card__body","layout":{"type":"constrained"}} -->
+						<div class="wp-block-group tcca-news-card__body">
+							<!-- wp:post-title {"isLink":true,"level":3} /-->
+							<!-- wp:post-excerpt /-->
+						</div>
+						<!-- /wp:group -->
+					</div>
+					<!-- /wp:group -->
+				<!-- /wp:post-template -->
+
+				<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+					<!-- wp:query-pagination-previous /-->
+					<!-- wp:query-pagination-numbers /-->
+					<!-- wp:query-pagination-next /-->
+				<!-- /wp:query-pagination -->
+
+				<!-- wp:query-no-results -->
+					<!-- wp:paragraph --><p>ไม่พบผลลัพธ์</p><!-- /wp:paragraph -->
+				<!-- /wp:query-no-results -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

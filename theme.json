@@ -1,0 +1,229 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": false,
+    "layout": {
+      "contentSize": "1280px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "background": true,
+      "custom": true,
+      "customDuotone": true,
+      "customGradient": true,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "text": true,
+      "palette": [
+        { "slug": "navy",         "color": "#16385f", "name": "Navy"        },
+        { "slug": "navy-600",     "color": "#0f2947", "name": "Navy 600"    },
+        { "slug": "navy-700",     "color": "#0b1f38", "name": "Navy 700"    },
+        { "slug": "navy-800",     "color": "#081729", "name": "Navy 800"    },
+        { "slug": "orange-tcca",  "color": "#e87a26", "name": "Orange TCCA" },
+        { "slug": "orange-light", "color": "#f4a35b", "name": "Orange Light"},
+        { "slug": "orange-soft",  "color": "#fdecd8", "name": "Orange Soft" },
+        { "slug": "cream",        "color": "#fff8ef", "name": "Cream"       },
+        { "slug": "white",        "color": "#ffffff", "name": "White"       },
+        { "slug": "black",        "color": "#04101d", "name": "Black"       },
+        { "slug": "pink",         "color": "#ff5a8a", "name": "Accent Pink" },
+        { "slug": "yellow",       "color": "#f9e24a", "name": "Accent Yellow"},
+        { "slug": "lime",         "color": "#b2ea3a", "name": "Accent Lime" },
+        { "slug": "cyan",         "color": "#3ed0e6", "name": "Accent Cyan" },
+        { "slug": "violet",       "color": "#8a5cff", "name": "Accent Violet"}
+      ],
+      "gradients": [
+        {
+          "slug": "brand",
+          "name": "Brand Gradient",
+          "gradient": "linear-gradient(92deg, #ff5a8a 0%, #e87a26 22%, #f9e24a 44%, #b2ea3a 60%, #3ed0e6 76%, #8a5cff 100%)"
+        }
+      ]
+    },
+    "typography": {
+      "customFontSize": true,
+      "fluid": true,
+      "lineHeight": true,
+      "letterSpacing": true,
+      "fontWeight": true,
+      "fontStyle": true,
+      "textTransform": true,
+      "textDecoration": true,
+      "fontFamilies": [
+        {
+          "slug": "sans",
+          "name": "Sans (Body)",
+          "fontFamily": "'Google Sans Text', 'Google Sans', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Google Sans Text",
+              "fontWeight": "400 700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["https://fonts.gstatic.com/s/googlesanstext/v1/5aUu9-K2oGOYxFhhZyzsZS_p8DOJJg.woff2"]
+            },
+            {
+              "fontFamily": "Plus Jakarta Sans",
+              "fontWeight": "200 800",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["https://fonts.gstatic.com/s/plusjakartasans/v8/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qP7lYAvXQQ.woff2"]
+            }
+          ]
+        },
+        {
+          "slug": "display",
+          "name": "Display (DB Heavent)",
+          "fontFamily": "'DB Heavent', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "DB Heavent",
+              "fontWeight": "100",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["file:./assets/fonts/heavent-thin.woff2", "file:./assets/fonts/heavent-thin.woff"]
+            },
+            {
+              "fontFamily": "DB Heavent",
+              "fontWeight": "300",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["file:./assets/fonts/heavent-light.woff2", "file:./assets/fonts/heavent-light.woff"]
+            },
+            {
+              "fontFamily": "DB Heavent",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["file:./assets/fonts/heavent-regular.woff2", "file:./assets/fonts/heavent-regular.woff"]
+            },
+            {
+              "fontFamily": "DB Heavent",
+              "fontWeight": "500",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["file:./assets/fonts/heavent-medium.woff2", "file:./assets/fonts/heavent-medium.woff"]
+            },
+            {
+              "fontFamily": "DB Heavent",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": ["file:./assets/fonts/heavent-bold.woff2", "file:./assets/fonts/heavent-bold.woff"]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small",   "size": "0.875rem",                              "name": "Small"   },
+        { "slug": "medium",  "size": "1rem",                                  "name": "Medium"  },
+        { "slug": "large",   "size": "clamp(1.125rem, 1rem + 0.5vw, 1.25rem)","name": "Large"   },
+        { "slug": "x-large", "size": "clamp(1.5rem, 1rem + 2vw, 2rem)",       "name": "X-Large" },
+        { "slug": "xx-large","size": "clamp(2rem, 1rem + 4vw, 3.5rem)",       "name": "2X-Large"},
+        { "slug": "display", "size": "clamp(2.5rem, 1rem + 6vw, 5.5rem)",     "name": "Display" }
+      ]
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true,
+      "units": ["px", "em", "rem", "%", "vh", "vw"],
+      "spacingScale": {
+        "operator": "*",
+        "increment": 1.5,
+        "steps": 7,
+        "mediumStep": 1.5,
+        "unit": "rem"
+      }
+    },
+    "border": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--cream)",
+      "text": "var(--wp--preset--color--navy-700)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)",
+      "fontSize": "1rem",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "700",
+          "lineHeight": "0.95"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "700",
+          "lineHeight": "1.05"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "600"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--navy-700)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--orange-tcca)"
+          }
+        }
+      },
+      "button": {
+        "border": { "radius": "9999px" },
+        "color": {
+          "background": "var(--wp--preset--color--navy-700)",
+          "text": "var(--wp--preset--color--cream)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "600",
+          "fontSize": "1.125rem"
+        },
+        "spacing": {
+          "padding": { "top": "0.9rem", "right": "1.75rem", "bottom": "0.9rem", "left": "1.75rem" }
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--navy-800)",
+            "text": "var(--wp--preset--color--cream)"
+          }
+        }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ],
+  "customTemplates": [
+    { "name": "page-home",     "title": "Home (Front Page)",   "postTypes": ["page"] },
+    { "name": "page-about",    "title": "About",               "postTypes": ["page"] },
+    { "name": "page-register", "title": "Register / Membership","postTypes": ["page"] },
+    { "name": "page-news",     "title": "News Index",          "postTypes": ["page"] }
+  ]
+}
